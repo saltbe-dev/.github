@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Thanks for reporting. Security problems go privately through
+        Security → Report a vulnerability, not here.
+        Never paste tokens, API keys or other secrets.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version or commit you ran.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Operating system, and anything else involved (browser, container runtime, AI CLI).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant lines, with anything private removed.
+      render: text
