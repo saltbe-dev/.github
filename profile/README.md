@@ -52,4 +52,3 @@ Vicent and Chip are a click away inside it.
 
 Issues and pull requests are welcome. Report security issues privately, through
 **Security → Report a vulnerability** on the repository, never in a public issue.
-Saltbe™, Brine™ and Vicent™ are trademarks: forks are welcome under their own names.
