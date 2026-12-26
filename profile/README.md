@@ -1,12 +1,35 @@
 # Saltbe
 
-**Let AI agents write your code without handing them your computer.**
+**Tools for people who create with AI: safe for your code, made for your craft.**
+
+Saltbe makes open-source tools for developers, designers and makers who work with AI agents.
+Two things guide everything we build:
+
+- **Security first.** Your code, your secrets and your machine stay yours. Agents work in
+  sealed boxes, every tool they call is checked, and nothing leaves without you.
+  That is [Brine](https://github.com/saltbe-dev/brine) and
+  [Gunter](https://github.com/saltbe-dev/gunter).
+- **Made for creators.** Design, photo, video and code, by talking and pointing, with an AI
+  that remembers your project. That is [Vicent](https://github.com/saltbe-dev/vicent) and
+  Chip.
+
+Everything runs on your own computer, with the AI subscriptions and keys you already have.
+No data of yours on our servers unless you choose it.
+
+## Projects
+
+| | Project | What it does | License |
+|---|---|---|---|
+| 🧂 | **[Brine](https://github.com/saltbe-dev/brine)** | The isolation layer: AI coding agents in sealed boxes, steered from the browser, the desktop app or your phone. | AGPL-3.0 |
+| 🛡️ | **[Gunter](https://github.com/saltbe-dev/gunter)** | The guard: an MCP firewall that checks every tool before it gets in, and every app before it ships. | AGPL-3.0 |
+| 🎨 | **[Vicent](https://github.com/saltbe-dev/vicent)** | An AI creative copilot: design, photo and video, edited by talking and pointing. Free. | AGPL-3.0 |
+| 🧠 | **Chip** | Associative memory for your agents, so they remember the project and spend fewer tokens. A Saltbe account feature inside Brine; your notes stay on your computer unless you choose the cloud. | Paid |
+
+## Brine: an isolation layer, not another orchestrator
 
 <p align="center">
   <img src="brine-isolation.gif" alt="Three AI coding agents work in sealed boxes; one tries to read your SSH key and is stopped; finished work comes back as a reviewed pull request" width="820">
 </p>
-
-## Brine is an isolation layer, not another orchestrator
 
 Most tools that run AI coding agents are about running *more* of them. Brine is about running
 them **safely**. An agent like Claude Code, Codex or Gemini CLI works best with wide
@@ -53,17 +76,6 @@ feel quicker. Brine is for when what is at stake is sensitive:
 > sensitive, Brine is my best friend.
 >
 > — the maintainer
-
-## Projects
-
-| | Project | What it does | License |
-|---|---|---|---|
-| 🧂 | **[Brine](https://github.com/saltbe-dev/brine)** | The isolation layer: AI coding agents in sealed boxes, steered from the browser, the desktop app or your phone. | AGPL-3.0 |
-| 🛡️ | **[Gunter](https://github.com/saltbe-dev/gunter)** | The guard: an MCP firewall that checks every tool before it gets in, and every app before it ships. | AGPL-3.0 |
-| 🎨 | **[Vicent](https://github.com/saltbe-dev/vicent)** | An AI creative copilot: design, photo and video, edited by talking and pointing. Free. | AGPL-3.0 |
-| 🧠 | **Chip** | Associative memory for your agents, so they remember the project and spend fewer tokens. A Saltbe account feature inside Brine; your notes stay on your computer unless you choose the cloud. | Paid |
-
-All of it is self-hosted and uses the AI subscriptions and keys you already have.
 
 ## Get started
 
