@@ -32,6 +32,28 @@ whatever it likes. Brine draws a wall around each one.
 So you can give an agent full freedom inside its box, and keep the final say over what
 leaves it. And yes, it still runs them side by side, and you can watch them from your phone.
 
+## Who it is for
+
+If you want one big shared box where your agents have `sudo` and every tool, for fast
+day-to-day work on your own projects, there are tools built for exactly that, and they will
+feel quicker. Brine is for when what is at stake is sensitive:
+
+- **Work that has to pass a heavy audit.** Every action is recorded, risky ones wait for an
+  approval, and nothing reaches the main branch without a review.
+- **Environments that must stay isolated.** One sealed box per agent, apart from your
+  machine, your secrets and each other.
+- **Client and company code**, which must not leak or change without a review.
+- **Repositories you did not write**: opening a project does not run its code on your machine.
+- **Agents working on their own** (Autopilot), where you only review what comes back.
+
+## Why it exists
+
+> Brine was built out of need. Day to day, I use Claude directly and a broader tool for quick
+> work on my own projects. But when it is time to commit to main, or to touch anything
+> sensitive, Brine is my best friend.
+>
+> — the maintainer
+
 ## Projects
 
 | | Project | What it does | License |
